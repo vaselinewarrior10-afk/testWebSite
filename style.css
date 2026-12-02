@@ -1,0 +1,446 @@
+@font-face {
+    font-family:"Onest";
+    src:url(./fonts/Onest-VariableFont_wght.ttf);
+    font-weight: 100 900;
+}
+
+h1{
+    margin:10px;
+    box-sizing: border-box;
+    font-size: clamp(24px,5vw,40px);
+}
+
+body{
+    margin:0px;
+    padding:0px;
+
+    background-color: #12151C;
+    color:#F1F5F9;
+
+    font-family: "Onest", sans-serif;
+}
+
+#gamePage{
+    display:none;
+    flex-direction: column;
+    align-items: center;
+}
+
+#welcomePage{
+    margin-top:120px;
+    box-sizing: border-box;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#welcomeContainer{
+    text-align: center;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:5px;
+    background-color: #272F3D;
+    border-radius: 15px;
+    box-sizing: border-box;
+    padding:1em;
+    width: 70%;
+    font-size:clamp(12px,4vw,25px);
+    max-width:500px;
+}
+
+
+
+#buttonStart{
+    box-sizing: border-box;
+    margin-top:15px;
+    background-color: #568BFA;
+    border:0px;
+    border-radius:15px;
+    width:clamp(100px,60%,300px);
+    height:clamp(45px,6vw,60px);
+    font-size:clamp(12px,4vw,20px);
+    color:white;
+}
+
+#buttonStart:hover{
+    transform:scale(1.02);
+    box-shadow: 0 0 15px rgba(86, 139, 250, 4);
+}
+
+#buttonStart:active{
+    background-color: #4166b7;
+}
+
+h2{
+    text-align: center;
+    margin:20px;
+    margin-top:30px;
+    margin-left:20px;
+    margin-right:20px;
+    padding:0px;
+    box-sizing: border-box;
+}
+
+#gridContainer{
+    box-sizing: border-box;
+    display:grid;
+    grid-template-columns: repeat(4, minmax(0,1fr));
+    grid-template-rows: 75px 350px 75px;
+    gap:10px;
+    max-width:90%;
+}
+
+#gridContainer > div{
+    background-color: #1C222D;
+    border-radius:10px;
+}
+
+#progressContainer{
+    grid-column:1/5;   
+}
+
+#companyContainer{
+    grid-column:1/5;
+}
+
+#rightAnswer{
+    padding:10px;
+    box-sizing: border-box;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center;
+}
+
+#incorrectAnswer{
+    padding:10px;
+    box-sizing: border-box;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center;
+}
+
+#series{
+    padding:10px;
+    box-sizing: border-box;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center;
+}
+
+#bestSeries{
+    text-align: center;
+    padding:10px;
+    box-sizing: border-box;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center;
+}
+
+.statisticTextSignature{
+    font-size:16px;
+    color:#a8a8a8;
+}
+
+.statisticTextMain{
+    font-size:25px;
+}
+
+#progressContainer{
+    box-sizing: border-box;
+    padding:20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+}
+
+#progressBar{
+    background-color: #272F3D;
+    width:100%;
+    height:10px;
+    border-radius:50px;
+}
+
+#fillProgress{
+    border-radius: 50px;
+    background-color: #568BFA;
+    width:10%;
+    height:100%;
+}
+
+#flexProgress{
+    width:100%;
+    box-sizing: border-box;
+    display:flex;
+    justify-content: space-between;
+}
+
+#companyLogo{
+    border-radius: 15px;
+    box-sizing: border-box;
+    width:200px;
+    height:200px;
+    object-fit:cover;
+    text-align: center;
+    color:black;
+}
+
+.showCard{
+    transform: translateX(-25px);
+    opacity:0;
+}
+
+.hideCard{
+    transform: translateX(25px);
+    opacity: 0;
+}
+
+#companyName{
+    font-size:20px;
+}
+
+#companyContainer{
+    padding:20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:15px;
+    
+}
+
+
+#buttonsContainer button{
+    color:white;
+    width:150px;
+    height: 50px;
+}
+
+#buttonReplay{
+    display:none;
+    background-color: #568BFA; 
+    border:0px;
+    border-radius:10px;
+}
+#buttonReplay:active{
+    background-color: #4166b7;
+}
+
+#buttonReplay:hover{
+    transform:scale(1.02);
+    box-shadow: 0 0 15px rgba(86, 139, 250, 4);
+}
+
+#buttonCompanyRemained{
+    background-color: #16C784;
+    border:0px;
+    border-radius:10px;
+}
+
+#buttonCompanyRemained:hover{
+    box-shadow: 0 0 15px rgba(22, 199, 132, 0.4);
+    transform: scale(1.02);
+}
+
+#buttonCompanyRemained:active{
+    background-color: #13ac71;
+}
+
+#correctAnswer{
+    color: #16C784;
+}
+
+#wrongAnswer{
+    color: #F05260;
+}
+
+#bestSeriesText{
+    color:#E9B85B
+}
+
+#buttonCompanyLeft{
+    background-color: #F05260;
+    border:0px;
+    border-radius:10px;
+}
+
+#buttonCompanyLeft:hover{
+    transform:scale(1.02);
+    box-shadow: 0 0 15px rgba(240, 82, 96, 0.4);
+}
+
+#buttonCompanyLeft:active{
+    background-color: #b23f48;
+}
+
+#buttonsContainer{
+    display:flex;
+    gap:10px;
+}
+
+#logoContainer{
+    width:200px;
+    height:200px;
+    position:relative;
+    transition:opacity 0.2s ease, transform 0.2s ease;
+    text-align: center;
+}
+
+#logoContainer::after{
+    content:"";
+
+    position:absolute;
+    inset:0;
+    border-radius: 15px;
+    opacity:0;
+    transition:opacity 0.2s ease;
+    
+}
+
+#logoContainer.correctAnswer::after{
+    background-color: rgba(34, 197, 94, 0.8);
+    opacity:1;
+}
+
+.scaleAnswer{
+    transform: scale(1.05);
+}
+
+#logoContainer.wrongAnswer::after{
+    background-color: rgba(239, 68, 68, 0.8);
+    opacity:1;
+}
+
+#textStatusAnswer{
+    font-size:25px;
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    z-index:1;
+}
+
+.resultText{
+    z-index: 1;
+    color:#12151C;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    position: absolute;
+}
+
+.linkBoosty{
+    z-index: 1;
+    color:#12151C;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    position: absolute;
+    text-align: center;
+}
+
+@keyframes shake{
+    0%{transform:translateX(0px);}
+    25%{transform:translateX(-8px);}
+    50%{transform:translateX(8px);}
+    75%{transform:translateX(-8px);}
+    100%{transform:translateX(0px);}
+}
+
+.shakeAnim{
+    animation:shake 0.4s ease;
+}
+
+@keyframes score{
+    0%{transform: scale(1) ;}
+    50%{transform:scale(1.2);}
+    100%{transform: scale(1);}
+}
+
+.scoreAnim{
+    animation: score 0.4s ease;
+}
+
+@media(max-width:500px){
+
+    #welcomeContainer{
+        width:75%;
+    }
+
+    .statisticTextSignature{
+        font-size: 8px;
+        overflow-wrap:anywhere;
+        text-align: center;
+    }
+    .statisticTextMain{
+        font-size: 20px;
+    }
+    #buttonsContainer button{
+        width:120px;
+        height: 40px;
+    }
+
+    #companyLogo{
+        width:150px;
+        height:150px;
+    }
+
+    #logoContainer{
+        width:150px;
+        height:150px;
+    }
+    #gridContainer{
+        grid-template-rows: 75px 280px 75px;
+        gap:5px;
+    }
+    #companyName{
+        font-size:16px;
+    }
+}
+
+@media(max-width:350px){
+    .statisticTextMain{
+        font-size: 15px;
+    }
+
+    #companyLogo{
+        width:125px;
+        height:125px;
+    }
+
+    #logoContainer{
+        width:125px;
+        height:125px;
+    }
+
+    #gridContainer{
+        grid-template-rows: 60px 240px 60px;
+    }
+
+    #buttonsContainer button{
+        width:100px;
+        height: 33px;
+    }
+
+    #flexProgress{
+        font-size:8px;
+    }
+    #progressBar{
+        height:7px;
+    }
+
+    #progressContainer{
+        gap:5px;
+    }
+
+    #companyName{
+        font-size:12px;
+    }
+}
