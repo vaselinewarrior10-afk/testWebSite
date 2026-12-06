@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>companyGame</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="welcomePage">
+        <div id="welcomeContainer">
+            <h1><span class="red">УШЛА</span> ИЛИ <span class="green">ОСТАЛАСЬ</span>?</h1>
+            <div>Проверь, насколько хорошо ты знаешь судьбу известных компаний в России.</div>
+            <div>100 компаний</div>
+            <div>Сможешь угадать все?</div>
+            <button id="buttonStart">Начать игру</button>
+        </div>
+    </div>
+    <div id="gamePage">
+        <h2>Осталась или Ушла?</h2>
+            <div id="gridContainer">
+                <div id="progressContainer">
+                    <div id="flexProgress">
+                        <div id="companyNumber">компания 1/100</div>
+                        <div id="progressPercents">1%</div>
+                    </div>
+                    <div id="progressBar">
+                        <div id="fillProgress"></div>
+                    </div>
+                </div>
+                <div id="companyContainer">
+                    <div id="logoContainer">
+                        <div id="textStatusAnswer"></div>
+                        <image id="companyLogo" src="./iconsCompanies/mercedes_benz_group.webp"></image>
+                    </div>
+                    <div id="companyName">MsDonald's</div>
+                    <div id="buttonsContainer">
+                        <button id="buttonCompanyLeft">ушла</button>
+                        <button id="buttonCompanyRemained">осталась</button>
+                        <button id="buttonReplay">на главную</button>
+                    </div>
+                </div>
+                <div id="rightAnswer">
+                    <div id="correctAnswer" class="statisticTextMain">0</div>
+                    <div class="statisticTextSignature" >правильно</div>
+                </div>
+                <div id="incorrectAnswer">
+                    <div id="wrongAnswer" class="statisticTextMain">0</div>
+                    <div class="statisticTextSignature">неправильно</div>
+                </div>
+                <div id="series">
+                    <div id="seriesText" class="statisticTextMain">0</div>
+                    <div class="statisticTextSignature">серия</div>
+                </div>
+                <div id="bestSeries">
+                    <div id="bestSeriesText" class="statisticTextMain">0</div>
+                    <div class="statisticTextSignature">рекорд</div>
+                </div>
+            </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
